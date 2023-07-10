@@ -28,9 +28,8 @@ Among current priorities are the composition of works exploring artistic uses fo
 In collaboration with the LSU Cain Center for STEM Literacy, I developed the statewide STEM Pathway in Digital Design & Emergent Media which provides students and teachers across Louisiana the curriculum, training and experience integrating creativity with technology to make new media works.
 
 
-This site contains a portfolio of work at LSU from August 2010 to July 2023. 
+This site contains a portfolio of work at LSU from August 2010 to July 2023. It is not comprehensive, but shows a depth and breadth of activity that has helped the LSU EMDM program to become well reputed and highly active internationally. 
  
-
 
 ---- 
 
@@ -207,33 +206,63 @@ Causeway live interactive performance by Vincent Cellucci, Derick Ostrenko, and 
 ### _Dream Logos_
 
 
-
-### _Other Physical Theater Collaborations
-
-<section>
-
 ### _Light Pushes Through_
 
 Light Pushes Through is a unique outdoor showcase performance of dance and physical theater with newly composed live electronic music, live projections in a socially distanced grove of live oaks and Cyprus trees - Jesse Allison, Austin Franklin, Nicholas Erickson, Claudio Rivera, Paige Brown Jarreau, LSU Dance, LSU Physical Theatre, April 17, 2021
 
-Below are three movements composed for the physical theater performance. Each of these works is of variable length to be able to accommodate flexible performance durations on aerial silks, dance and physical theater.
+Below are images and three tableaux composed for the physical theater performance. Each of these works is of variable length to be able to accommodate flexible performance durations on aerial silks, dance and physical theater.
 
-?[Ether-piano](./Physical–Theatre/ether-piano.mp3 "Etheareal piano music for aerial silk performance by Paige Brown Jarreau")
+![Light Pushes Through Books](./Pandemic/LPT-Books.png)
+?[Twilight party](./Physical-Theatre/twilight-party.mp3 "Finale music for the circle of the ancients and dance exit.")
+![Light Pushes Through Musician-console](./Pandemic/LPT-Musician-console.png)
+![Light Pushes Through Musicians](./Pandemic/LPT-Musicians.png)
+?[Ether-piano](./Physical-Theatre/ether-piano.mp3 "Ethereal piano music for aerial silk performance by Paige Brown Jarreau")
+![Light Pushes Through Paige-above](./Pandemic/LPT-Paige-above.png)
+![Light Pushes Through Paige-circle](./Pandemic/LPT-Paige-circle.png)
+![Light Pushes Through Paige-cocoon](./Pandemic/LPT-Paige-cocoon.png)
+![Light Pushes Through Paige-flip](./Pandemic/LPT-Paige-flip.png)
+![Light Pushes Through Paige-swan](./Pandemic/LPT-Paige-swan.png)
+![Light Pushes Through Paige-twirl](./Pandemic/LPT-Paige-twirl.png)
+![Light Pushes Through face-silk-twirl](./Pandemic/LPT-face-silk-twirl.png)
+?[Mysticalisation](./Physical-Theatre/Mysticalisation-deep.mp3 "Mysticalisation for dance interlude")
+![Light Pushes Through fairy-flow](./Pandemic/LPT-fairy-flow.png)
+![Light Pushes Through fairy-glowing](./Pandemic/LPT-fairy-glowing.png)
+![Light Pushes Through fairy-lights](./Pandemic/LPT-fairy-lights.png)
+![Light Pushes Through glowing-book](./Pandemic/LPT-glowing-book.png)
+![Light Pushes Through lights](./Pandemic/LPT-lights.png)
+![Light Pushes Through lyra-screen](./Pandemic/LPT-lyra-screen.png)
+![Light Pushes Through lyra](./Pandemic/LPT-lyra.png)
+![Light Pushes Through music-dance](./Pandemic/LPT-music-dance.png)
+![Light Pushes Through performing-music](./Pandemic/LPT-performing-music.png)
+![Light Pushes Through performing-w-dancers](./Pandemic/LPT-performing-w-dancers.png)
+![Light Pushes Through tree-shadow](./Pandemic/LPT-tree-shadow.png)
 
-?[Twilight party](./Physical–Theatre/twilight-party.mp3 "Finale music for the circle of the ancients and dance exit.")
-
-?[Mysticalisation](./Physical–Theatre/Mysticalisation-deep.mp3 "Mysticalisation for dance interlude")
-
-</section>
 
 ### _Aerial Glass_
 
-### _Enovation_
+Live in-browser performance of aerial silks, video, and music designed and implemented by Jesse Allison with composer Austin Franklin, Nicholas Erickson - producer, with silks performance by Paige Brown Jarreau, LSU November 2020, Web Audio Conference, WAC-2021, July 5–7, 2021, Barcelona, Spain.
+
+![Aerial Glass Diagram](./Pandemic/aerial-diagram.jpg "Technical Diagram of the Aerial Glass work")
+
+![Aerial Glass Paige pre-composite](./Pandemic/AG-aerialFull.jpg "Paige Jarreau performance being streamed to each browser live")
+![Aerial Glass live compositing](./Pandemic/AG-liveComposite2.png "Live Compositing of the piece in browser")
+![Aerial Glass performance setup](./Pandemic/AG-performingCloseup.jpg "The performance setup")
+![Aerial Glass pre-composite](./Pandemic/AG-preComposite5.png "One of many clips of performers with composed music that can be triggered for playback live in browser")
+
+
+### _Other Physical Theater Collaborations_
+
+<section>
+
+### _Ennovation_
+
+Engineering and Art innovation initiative.
 
 ### Physical Theater Showcase
 
 TEDxLSU Talk with Sandra Park, Derick Ostrenko, Hye Yeon Nam
 
+</section>
 
 -----
 
@@ -284,53 +313,175 @@ odds and ends, samples of student work
 
 ## Conferences
 
-_NIME 2015_
-New Interfaces for Musical Expression
+### _NIME 2015_
 
-- NIME Trailer Video
-- NIME Poster
-- NIME Program
-- NIME Website
+As the conference chair, LSU hosted the 2015 International Conference on New Interfaces for Musical Expression in Baton Rouge. It consisted of 7 concerts, 12 paper sessions, sonic art installations, and a month long curated exhibit of sonic art at various venues throughout the Shaw Center for the Arts.
 
-_2014 Red Stick FutureFest & 2015 Red Stick International Festival_
+!?[NIME Trailer Video](./3-Service/1-Conferences/1.1-NIME2015_Trailer.mp4)
 
-- Images
-- FutureFest Promo Video
-- FutureFest Poster
-- 2015 Red Stick International Festival Website
+[![NIME Poster](./3-Service/1-Conferences/1.2-NIME2015_Poster.jpeg)](./3-Service/1-Conferences/1.2-NIME2015_Poster.pdf)
 
-_SLEO 2012_
-Symposium on Laptop Ensembles & Orchstras
+[NIME Program PDF](./3-Service/1-Conferences/1.3-NIME2015_Program.pdf)
 
-- Images
-- Proceedings
+[NIME Website](https://emdm.cct.lsu.edu/happenings/nime2015/)
+
+### _2015-2020 Red Stick International Festival_
+
+Co-director of the Red Stick International Festival including the Red Stick FutureFest events.
+
+[![FutureFest Poster](./3-Service/1-Conferences/2.4-FutureFest_Poster.jpg)](./3-Service/1-Conferences/2.4-FutureFest_Poster.pdf)
+
+!?[FutureFest Promo Video](./3-Service/1-Conferences/2.3-FutureFest_Promo.mp4 "Promo Video for the 2014 Red Stick FutureFest")
+
+
+![RedStick FutureFest](./3-Service/1-Conferences/2.1-RedStick_FutureFest_Showcase.jpg "Showcase of intermedia work at the FutureFest")
+![RedStick FutureFest](./3-Service/1-Conferences/2.2-RedStick_FutureFest.jpg)
+
+[Red Stick International Festival Website](https://redstickfestival.org/)
+
+### _SLEO 2012_
+
+International Symposium on Laptop Ensembles & Orchestras
+
+
+![SLEO 2012](./3-Service/1-Conferences/3.1-SLEO_Opening_Concert.jpg)
+
+[![SLEO Proceedings](./3-Service/1-Conferences/3.2-SLEO2012-Cover.jpg)](./3-Service/1-Conferences/3.2-SLEO2012.pdf)
+
+
+### Other Festivals, Happenings & Events
+
+NSEME 2017
+
+Electric LaTex Festival 2017
+
+Electric LaTex Festival 2023
+
+EMDM Goes to 11 Event 2022
+
+Digital Divide Concert 2015
+
+Perception 2011
 
 ## Concerts 
 
-- Laptop Orchestra of Louisiana
-- Cinema for the Ears
-- High Voltage
-- Miscellaneous Concerts, Recitals, Interventions, and Happenings
+### Pandemic
+
+The pandemic in 2020 and requisite social distancing required a massive rethinking and retooling for our Laptop Orchestra. It was an ideal situation to take on telematic performance in an experimental context. We put on 3 live in-browser concerts in the Fall of 2020 – Cinema for the Ears and two concerts of the Laptop Orchestra of Louisiana. 
+
+Please watch the video below prepared for the 2021 Web Audio Conference about these explorations.
+
+!?[Jesse Allison discusses LSU Concerts in the Pandemic](./Pandemic/pandemic-description.mp4 "Dr. Allison discusses LSU developments in telematic performance in-browser during the pandemic")
+
+[LOLs Concert of Telepresence program](./Pandemic/2020-11-02-LSU-Laptop-Orchestra.pdf) | [LOLs Telematic Becomes Automatic program](./Pandemic/2020-11-30-Laptop-Orchestra-of-Louisiana.pdf)
+
+!?[Telematic Streaming Center](./Pandemic/LOL20-StreamingCapture.mp4 "Clip of the telematic streaming center during concert")
+
+<section>
+
+#### Diagrams for each Telematic Piece on demand in the live performance web page
+
+Please click on the images below and look through the concert.
+
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/aerial-diagram.jpg "Aerial Silks")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/halfway-diagram.jpg "Halfway Decent Performance")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/kitchen-diagram.jpg "Kitchen browser performance")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/mcluhen-diagram.jpg "McLuhen JS Live Performance of the browser")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/choir-360-diagram.jpg "LSU Choir performing a 360º live stream of a socially distanced piece by Pauline Oliveros")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/hocket-1-diagram.jpg "Hocket no. 1 group improvisation")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/lc-1-diagram.jpg "Live Coding piece no. 1")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/primordial-diagram.jpg "Primordial Glitches")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/glass-harp-diagram.jpg "Glass Harp live browser performance")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/hocket-2-diagram.jpg "Hocket no. 2 group improvisation")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/lc-2-diagram.jpg "Live Coding piece no. 2")
+![LOL Telematic Piece Diagrams](./Pandemic/diagrams/telepiano-diagram.jpg "Telepiano Disclavier stream")
+
+
+</section>
+
+![LOL Telematic Rehearsal](./Pandemic/LOL-telematic-rehearsal.png "LOLs rehearsing Hocket while streaming to Twitch")
+
+![LOL Telematic Tech Meeting](./Pandemic/LOL-telematic-tech-rehearsal-setup.png "LOLs meeting to prepare for the Tech Rehearsal")
+
+
+### Laptop Orchestra of Louisiana
+
+### Cinema for the Ears
+
+### High Voltage
+
+### Miscellaneous Concerts, Recitals, Interventions, and Happenings
+
+
 
 ## Outreach
 
-_EMDM Academy_
+### LSU STEM Pathway in Digital Design & Emergent Media
 
-- Site
-- EMDM Academy Promo Video
-- Images
+I have overseen the development of the Liberty Magnet High Digital Media Academy curriculum into a statewide LSU STEM Certification Pathway in Digital Design & Emergent Media. This work provides an avenue for Louisiana public schools to implement a high quality curriculum teaching computational skills through the lens of artistic expression. These are the digital media production skills required of nearly all jobs in the tech sector, as well as the _21st century skills_ required to do group project work, critical thinking, and hone creative practice to be productive and excel in our digital world. We are able to provide training support for all teachers of courses in this pathway and schools receive funding through the state for these certifications. Students are prepared for college and industry and can obtain a STEM Certification on their diploma, Industry Based Credentials, and even Dual Enrollment credit in a number of courses. In its pilot phases it is already reaching dozens of schools, over a hundred teachers and thousands of students with broadening impact each year.
 
-_Girls Rock_
+[lsupathways.org](https://lsupathways.org) | [ddem.lsupathways.org](https://ddem.lsupathways.org)
+
+
+### EMDM Academy
+
+The EMDM program groups our outreach activities under the umbrella of the EMDM Academy. [emdm.lsu.edu/academy](https://emdm.cct.lsu.edu/academy/)
+
+!?[EMDM Academy at St Lukes](./3-Service/3-Outreach/1.2-St.Luke-Video-2013.mp4 "Mobile Music workshop at St. Luke's Episcopal Middle School")
+
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.3-Sound_Engineering_meets_Digital_Art.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.4-Sound_Engineering_Scoring_Video.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.5-Sound_Engineering.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.6-SoundEngineering_work.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.7-StLukes_Performance.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.8-EMDM_Academy_Kinder-scores.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/1.9-EMDM_Academy_Kindergartners.jpg)
+
+
+### Girls Rock
+
 Week long summer camp for ~25 middle school girls.
 
-- Girls Rock Promo Video
-- Girls Rock Images
-- Girls Rock Videos
+!?[Girls Rock Promo Video](./3-Service/3-Outreach/2.1-GirlsRock2014Final.mp4 "This is Girls Rock camp at LSU")
 
-_Other_
+![EMDM Outreach Activities](./3-Service/3-Outreach/2.2-girlrocklogo.png)
+![EMDM Outreach Activities](./3-Service/3-Outreach/2.3-Girls_Rock_Rehearsal.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/2.4-Girls_Rock_Rehearse_with_score.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/2.5-Girls_Rock_Rehearse.jpg)
 
-- Images of other Outreach Events
+!?[Girls Rock Space Sonification Video](./3-Service/3-Outreach/2.6-Girls%20Rock%20Sonification%20Sample.mp4 "Sonification and Musification to NASA space visualisations at Girls Rock camp")
 
+!?[Girls Rock Underwater Musification Video](./3-Service/3-Outreach/2.7-Girls%20Rock%202015.mp4 "Musification for the Sea")
+
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-215.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-397.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-646.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-296.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-477.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-787.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-387.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-490.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-821.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-395.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-494.jpg)
+![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-835.jpg)
+
+### Other Outreach
+
+Images of other EMDM Outreach Events at LSU, EBR Public Libraries, Louisiana Art & Science Museum and more.
+
+![EMDM Outreach Activities](./3-Service/3-Outreach/3.1-2014_MakerFaireBR_Acoustic-Digital.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/3.2-2014_MakerFaireBR.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/3.3-LASM_Engineering_Day.jpg)
+![EMDM Outreach Activities](./3-Service/3-Outreach/3.4-LASM_Engineering_Day2.jpg)
+
+Programming Music 
+
+![2015 Programming Music Pics](./3-Service/3-Outreach/ProgrammingMusic2015/DSC_0316.jpg)
+![2015 Programming Music Pics](./3-Service/3-Outreach/ProgrammingMusic2015/DSC_0480.jpg)
+![2015 Programming Music Pics](./3-Service/3-Outreach/ProgrammingMusic2015/PANO_20150731_162000.jpg)
+![2015 Programming Music Pics](./3-Service/3-Outreach/ProgrammingMusic2015/DSC_0440.jpg)
+![2015 Programming Music Pics](./3-Service/3-Outreach/ProgrammingMusic2015/DSC_0500.jpg)
 
 ----
 
