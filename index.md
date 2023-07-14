@@ -122,7 +122,9 @@ Humming Mississippi - (Jesse Allison and Derick Ostrenko) an interactive sound i
 
 ### _Diamonds in Dystopia_
 
-Jesse Allison, Derick Ostrenko and Vincent Cellucci – an interactive sound and video installation of Diamonds in Dystopia.   Exhibited at the Ogden Museum of Contemporary Art in New Orleans in 2017.  [diamonds.emdm.io](https://diamonds.emdm.io)
+Jesse Allison, Derick Ostrenko and Vincent Cellucci – an interactive sound and video installation of Diamonds in Dystopia.   Exhibited at the Ogden Museum of Contemporary Art in New Orleans in 2017.  
+
+See detail below: [Diamonds in Dystopia](#diamonds-in-dystopia)
 
 
 
@@ -149,6 +151,10 @@ Jesse Allison & John Fillwalk – an interactive video poetry piece incorporatin
 
 
 </section>
+
+
+
+
 
 
 ## Sonification
@@ -184,20 +190,78 @@ Sonification of fish heart data, 16 channel fixed media, 2023. A collaboration w
 
 
 
+
+
+
+
 ## Participative Works
 
+### _Gravity\|Density_
+
+by Jesse Allison & Anthony Marasco
+
+For cyber-hacked devices and mobile devices, and intrepid explorers
+
+Gravity | Density is a work for cyber-hacked devices and Web Audio applications with thematic material drawn from humankind’s fascination with the universe. [gravity.emdm.io](https://gravity.emdm.io/about)
+
+In Gravity | Density, we begin by manipulating fixed-audio sources through the performance of hacked CD players. The sonic results of this mangled audio is sampled and then distributed to the audience’s mobile devices in both passive and interactive manners. Passive distributions allow us to create intricately-spatialized rhythmic interplay between the glitching CD players and the blanket of overlapping samples dispersed throughout the networked audience. Active distributions allow the audience to join in our performance; by sampling small portions of the audio, processing and looping these sounds and sending them back to the performers, we string this audio together and feed it into a cyber-controlled distortion pedal before sending it back to the audience for more manipulation. This results in overlapping cycles of control and audio generation between performer, audience, network, and machine.
+
+![Performing G-D](./1-Sonic_Art/5-Participative-Works/gd-performance-far.png "Performance at the Web Audio Conference 2019")
+![Close up of performance](./1-Sonic_Art/5-Participative-Works/gd-performance-look.png "Ready for launch? T-10")
+![Audience screen](./1-Sonic_Art/5-Participative-Works/gd-sputnik-play.png "Sample & looping playback interface for the Audience")
+![Command Interface](./1-Sonic_Art/5-Participative-Works/gd-control-ends.png "Command interface for triggering samples across the entire audience")
+![Combined Audience and Control Screens](./1-Sonic_Art/5-Participative-Works/gd-sputnik-looping.png "Side by side detail of audience and control interfaces")
+
+
+!?[Gravity-Density WAC 2019](./1-Sonic_Art/5-Participative-Works/gravity-density-WAC2019.mp4 "Performance of Gravity\|Density by Jesse Allison and Anthony Marasco at the 2019 Web Audio Conference")
+
+
+
 ### _Diamonds in Dystopia_
-Jesse Allison, Derick Ostrenko and Vincent Cellucci – an interactive sound and video installation of Diamonds in Dystopia.   Exhibited at the Ogden Museum of Contemporary Art in New Orleans in 2017.  [diamonds.emdm.io](https://diamonds.emdm.io)
+Jesse Allison, Derick Ostrenko and Vincent Cellucci 
 
-!?[NIME 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-in-Dystopia.mp4)
+_Diamonds in Dystopia_ is an interactive, live-streaming poetry web app that takes the audience through the sensory decisions and experience of creating a poem collectively. The audience acts as collaborator by sending word selections that resonate with individual users by tapping them on their mobiles to trigger Markov chain reactions, creatively data mining 2500+ TED talks to send an improvisational stanza and audio effects as a performance enhancer to the poet on stage. The individual taps coming from the audience also trigger synthesized audio effects at varying pitches to create a musical experience as well as contributing to the visual projection of the poem.
 
-!?[TEDxLSU 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-TEDx.mp4)
+Created by Vincent A. Cellucci (poet and CxC Art + Design Coordinator), Jesse Allison (Professor of Experimental Music), and Derick Ostenko (Professor of Digital Art), the app uses advanced coding techniques to aggregate TED Talk transcripts as found text to generate a collective conscious sound installation and interactive web app from a foundational poem that Cellucci created using the same Markov chains creative process, which enables succinct recombination of massive amounts of language as source material. The app creators are interested in creative data mining and incorporating interactive media into performances that challenge people’s perceptions and expectations for the mediums of music, digital art and design, and poetry. Why? Because we’re pushing the traditional boundaries of technology, entertainment, and design (TED).
+  
+[diamonds.emdm.io](https://diamonds.emdm.io)
+
+!?[NIME 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-in-Dystopia.mp4 "Overview of Diamonds in Dystopia.")
+
+!?[TEDxLSU 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-TEDx.mp4 "Performance of Diamonds in Dystopia at TEDxLSU 2016")
 
 ### _Causeway_
 
-Causeway live interactive performance by Vincent Cellucci, Derick Ostrenko, and Jesse Allison at the 2016 Conference on New Interfaces for Musical Expression, Brisbane, Australia. July 2016
+_Causeway_ is an interactive poetry app and performance written by Vincent Cellucci with audio/interactivity by Jesse Allison and visuals by Derick Ostrenko. Originally a part of Cellucci's book, An Easy Place / To Die, the poem "Causeway" was inspired by events following Hurricane Katrina. The piece can be experienced as a performance or by itself as a mobile application. When Causeway is put on as a performance Cellucci reads the poem aloud while audience members interact by tapping phrases from the poem on their mobile devices to collectively transform visuals displayed on a large projection. Each tap produces a sonic echo taken from Cellucci's voice and causes his words to ripple through the theater. As an application this experience is containerized on the mobile device so that many users over time contribute to an ongoing visualization.
+
+[causeway.emdm.io](https://causeway.emdm.io)
+
 
 !?[Causeway \@ NIME 2016 Brisbane](./1-Sonic_Art/5-Participative-Works/Causeway-NIME2016.mp4 "Performance of Causeway at NIME 2016")
+
+### _No Peace_
+
+No Peace – interactive, collective website experience, 2023. 
+
+[No Peace Website](https://peace.emdm.io)
+
+![No Peace](./1-Sonic_Art/5-Participative-Works/2-no-peace-info-redacted-crop.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/3-no-peace-begin-1.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/4-no-peace-begin-2.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/5-no-peace-begin-3.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/6-no-peace-begin-4.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/7-no-peace-begin-5.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/8-no-peace-begin-6.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/9-no-peace-begin-7.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/10-no-peace-begin-8.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/11-no-peace-call.png)
+![No Peace](./1-Sonic_Art/5-Participative-Works/12-no-peace-end.png)
+
+
+!?[No Peace](./1-Sonic_Art/5-Participative-Works/no-peace.mp4)
+
+![No Peace Audience](./1-Sonic_Art/5-Participative-Works/no-peace-bright-wide.jpg "Audience at the Premier at the 2023 Han & Heung Festival")
+
 
 
 
@@ -266,48 +330,121 @@ TEDxLSU Talk with Sandra Park, Derick Ostrenko, Hye Yeon Nam
 
 -----
 
+
+
+
+
+
+
+
+
+
+
+
 # Research
+
+As a researcher in the Cultural Computing Focus Area in the Center for Computation & Technology, I have focused on distributed performance systems and mobile computing, developing art related software and open-source frameworks enabling new forms of sonic art.
+
+Since joining LSU in the Fall of 2010, I have been Pi or Co-PI for over 4 million dollars in external funding for the college. 
+
 
 ## Distributed Performance
 
-_Nexus_
+### _Nexus-js_
 
-- Web Page
-- Nexus Overview Video
-- Github Repository
-- Image
+Nexus is a set of experimental tools developed for creating distributed performance systems that connect elements through web apps. First developed in Ruby on Rails, it has formed into two primary streams, NexusUI – a set of user interface objects written in javascript providing musically useful interactions; and NexusHUB – a web app framework built in Node.js to help facilitate the creation of performance systems distributed across web browsers, OSC apps, web services, projection, etc.
 
-_BRAID_
+__Websites__
 
-- BRAID Overview Video
-- BRAID instrument web site
-- Image
+[Nexus UI Website](https://nexus-js.github.io/ui/)  |  [Nexus UI API](https://nexus-js.github.io/ui/api/#intro)
 
-- Publications
-- Images
+
+![Nexus Project](./2-Research/1-Distributed_Performance/1.4-Nexus_at_NIME_2013.jpg "Nexus presented at NIME 2013")
+![Distributed Performance at WAC](./2-Research/1-Distributed_Performance/3.4-WAC_Paris_Performance.jpg "Distributed Performance at WAC2016")
+![Nexus](./2-Research/1-Distributed_Performance/3.5-Performance_at_WAC_Paris.jpg "Performing in Paris")
+
+__Publications__
+
+[NEXUS: Collaborative Performance for the Masses, Handling Instrument Interface Distribution through the Web NIME 2013](./2-Research/1-Distributed_Performance/3.2-Nexus_NIME2013.pdf)
+
+[Expressive Mobile Development with NexusUI NIME2014](./2-Research/1-Distributed_Performance/3.1-Expressive_Mobile_Development_NexusUI.pdf)
+
+
+!?[Nexus Overview Video](./2-Research/1-Distributed_Performance/1.2-NexusUI_Mobile_Library.mp4)
+
+__Selection of Works created with NexusHUB & NexusUI__
+
+[Gravity\|Density](https://gravity.emdm.io)
+
+[Diamonds in Dystopia](#diamonds-in-dystopia)
+
+[Causeway](#causeway)
+
+[No Peace](#no-peace)
+
+
+
+### _BRAID_
+
+_Braid_ (Browser Audio Interface and Database) is a web audio instrument-building environment developed with the NexusUI platform. Capitalizing on the utility of NexusUI audio interface widgets, the integration of inline web audio within a drag-and-drop interface-building environment creates a functional instrument building tool. A modified Model-View-Controller architecture integrates DSP code and interface. This allows for serialization to a database for saving and sharing web audio instruments for later performance.
+
+!?[BRAID Overview Video](./2-Research/1-Distributed_Performance/2.1-Braid_Demo.mp4 "BRAID Overview Video")
+
+![Image of BRAID Site](./2-Research/1-Distributed_Performance/2.3-Ben_presents_BRAID_at_WAC_Paris.jpg)
+
+[Publications](./2-Research/1-Distributed_Performance/3.3-WAC_BRAID_Paper.pdf)
+
 
 ## Mobile Music
 
 _Synthesthesia App_
 
-- Images
-- Score to Synaesthesia
+![Synthesthesia](./2-Research/2-Mobile_Music/1.1-Synthesthesia_App.jpg "Synthesthesia IOS App")
+![Synthesthesia](./2-Research/2-Mobile_Music/1.2-Synaesthesia_Girls_Choir1.jpg "LSU Girls Choir Performance")
+![Synthesthesia](./2-Research/2-Mobile_Music/1.3-Synaesthesia_Girls_Choir2.jpg "LSU Girls Choir Performance")
+![Synthesthesia](./2-Research/2-Mobile_Music/1.4-Synaesthesia_Sarah_Bartolome_Conducting.jpg "Dr. Sarah Bartolome conducting the LSU Girls Choir")
+
+[Score to Synaesthesia](./2-Research/2-Mobile_Music/1.5-Synaesthesia.pdf)
 
 _Pitch Canvas App_
 
-- Images
-- Publication
+![Pitch Canvas](./2-Research/2-Mobile_Music/2.1-Pitch_Canvas_App.jpg "Pitch Canvas")
+![Pitch Canvas](./2-Research/2-Mobile_Music/2.2-Pitch_Canvas_with_Haptic_Overlay.jpg "Pitch Canvas with Haptic Overlay")
 
-_Mobile [App | Art | Action] Group (MAG) & iOS App Bootcamp_
+[Pitch Canvas Publication](./2-Research/2-Mobile_Music/2.3-NIME2014_Pitch_Canvas_533_paper.pdf)
 
-- Images
+_Mobile [App | Art | Action] Group (MAG)_
+
+![MAG](./2-Research/2-Mobile_Music/3.1-MAG_Mobile_Music_App_a_Thon.jpg "Mobile Music App-a-thon")
+![MAG](./2-Research/2-Mobile_Music/3.2-MAG_App_a_Thon_Complete.jpg "Mobile Apps complete")
+![MAG](./2-Research/2-Mobile_Music/3.3-MAG_App_a_Thon_Performance.jpg "Mobile App-a-thon Performance")
+![MAG](./2-Research/2-Mobile_Music/3.4-MAG_Mobile_Music_Performance.jpg "Mobile Music Performance")
+![MAG](./2-Research/2-Mobile_Music/3.5-MAG_TheFunky_App.jpg "The Funky App Created at the App-a-thon")
+
+_iOS App Bootcamp_
+
+![App Bootcamp](./2-Research/2-Mobile_Music/3.6-iOS_Bootcamp_Vocales_App.jpg "ABC Vocales App created at the IOS Bootcamp")
+![App Bootcamp](./2-Research/2-Mobile_Music/3.7-iOS_Bootcamp_Wiki_Wars.jpg "Wiki Wars App created at the IOS Bootcamp")
+![App Bootcamp](./2-Research/2-Mobile_Music/3.8-Mobile_Performance_System.jpg "Mobile Performance System")
 
 
-## Other
-
-odds and ends, samples of student work
 
 -----
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Service
 
@@ -406,11 +543,47 @@ Please click on the images below and look through the concert.
 
 ### Laptop Orchestra of Louisiana
 
+![LOLs](./3-Service/2-Concerts/1.1-2012_LOL_Windfarm.jpg "Windfarm")
+![LOLs](./3-Service/2-Concerts/1.10-2014_LOLs.jpg)
+![LOLs](./3-Service/2-Concerts/1.11-2014_LOLs2.jpg)
+![LOLs](./3-Service/2-Concerts/1.12-LOL_Live_Coding.jpg)
+![LOLs](./3-Service/2-Concerts/1.13-LOL_Rehearsal.jpg)
+![LOLs](./3-Service/2-Concerts/1.14-2014_LOL_thrOW_Rehearsal.jpg)
+![LOLs](./3-Service/2-Concerts/1.15-2014_LOLs_Play_ProspectFestival3_BatonRouge.jpg)
+![LOLs](./3-Service/2-Concerts/1.16-2014_LOL_Recording_Session.jpg)
+![LOLs](./3-Service/2-Concerts/1.2-2012_LOL_Concert-Spectacular.jpg)
+![LOLs](./3-Service/2-Concerts/1.3-2013_LOL_Recombinant_Features.jpg)
+![LOLs](./3-Service/2-Concerts/1.4-2013_LOL_Warm_up.jpg)
+![LOLs](./3-Service/2-Concerts/1.5-2014_LOL_explosion.jpg)
+![LOLs](./3-Service/2-Concerts/1.6-2014_Laptop_Orchestra_of_Louisiana.jpg)
+![LOLs](./3-Service/2-Concerts/1.7-2014_LOL_Forbbiden_Planet.jpg)
+![LOLs](./3-Service/2-Concerts/1.8-2014_LOL_Live_Coding_Gibber.jpg)
+![LOLs](./3-Service/2-Concerts/1.9-2014_LOL_Rain.jpg)
+
+
 ### Cinema for the Ears
+
+![C4tE](./3-Service/2-Concerts/2.1-2015_Cinema_for_the_Ears.jpg)
+![C4tE](./3-Service/2-Concerts/2.2-2014_Cinema4theEars_Student_Performance.jpg)
+![C4tE](./3-Service/2-Concerts/2.3-Cinema4theEars_2013.jpg)
+![C4tE](./3-Service/2-Concerts/2.4-CinemaForTheEars_2013.jpg)
+
 
 ### High Voltage
 
+[High Voltage 2015 Program](./3-Service/2-Concerts/3.1-2015_High_Voltage_Concert.pdf)
+
+
 ### Miscellaneous Concerts, Recitals, Interventions, and Happenings
+
+![Recital](./3-Service/2-Concerts/4.1-2012_Spin.jpg)
+![Concert](./3-Service/2-Concerts/4.2-2012_Vessel_Of_Meditation.jpg)
+![Concert](./3-Service/2-Concerts/4.3-2012_Girls_Choir_Synaesthesia.jpg)
+![Concert](./3-Service/2-Concerts/4.4-2013_Physical_Computing_Intervention.jpg)
+![Concert](./3-Service/2-Concerts/4.5-2013_Augmented_Instruments_Intervention.jpg)
+
+
+
 
 
 
@@ -421,6 +594,16 @@ Please click on the images below and look through the concert.
 I have overseen the development of the Liberty Magnet High Digital Media Academy curriculum into a statewide LSU STEM Certification Pathway in Digital Design & Emergent Media. This work provides an avenue for Louisiana public schools to implement a high quality curriculum teaching computational skills through the lens of artistic expression. These are the digital media production skills required of nearly all jobs in the tech sector, as well as the _21st century skills_ required to do group project work, critical thinking, and hone creative practice to be productive and excel in our digital world. We are able to provide training support for all teachers of courses in this pathway and schools receive funding through the state for these certifications. Students are prepared for college and industry and can obtain a STEM Certification on their diploma, Industry Based Credentials, and even Dual Enrollment credit in a number of courses. In its pilot phases it is already reaching dozens of schools, over a hundred teachers and thousands of students with broadening impact each year.
 
 [lsupathways.org](https://lsupathways.org) | [ddem.lsupathways.org](https://ddem.lsupathways.org)
+
+!?[DDEM](./DDEM/LPB-Rethinking-Education.mp4 "LPB Rethinking Education")
+
+----
+
+!?[DDEM](./DDEM/US-Department-of-Education-Assistant-Secretary-Visits-Lee-Magnet-High-School.mp4 "US Dept of Education visits STEM Pathways")
+
+----
+
+!?[DDEM](./DDEM/DSHS%20STEM%20Class%20Offerings%20-%20Digital%20Storytelling-2WfrmUAQTsc.mp4 "Denham Springs High School Digital Storytelling Class")
 
 
 ### EMDM Academy
@@ -496,11 +679,33 @@ Programming Music
 
 ## Student Samples
 
+![EMDM Student Work](./4-Teaching/Student-samples/Bardin-Cyberinet-2023.JPG "Matthew Bardin and the Cyberinet augmented instrument")
+![EMDM Student Work](./4-Teaching/Student-samples/DSC_6422.jpg "Laptop Orchestra Rehearsal")
+!?[EMDM Student Work](./4-Teaching/Student-samples/Elizondo-Dissertation.mp4 "Bryan Elizondo's Eurorack module 8-channel panner")
+!?[EMDM Student Work](./4-Teaching/Student-samples/EMDM-Cage-4.mp4 "Collective EMDM project building an Cage Quartet's automaton")
+![EMDM Student Work](./4-Teaching/Student-samples/LOLS_2013.jpg "The 2013 Laptop Orchestra of Louisiana")
+![EMDM Student Work](./4-Teaching/Student-samples/LOLs_2014_livecoding.jpg "2014 LOLs Livecoding")
+![EMDM Student Work](./4-Teaching/Student-samples/Mitchusson-Duke-Skellington.png "Chase Mitchusson performs as Duke Skellington")
+!?[EMDM Student Work](./4-Teaching/Student-samples/Viator-soundcheck-HighVoltage.mp4 "Landon Viator soundchecks on his hexaphonic audio control device")
 
-## Syllabi
+![EMDM Student Work](./2-Research/3-Other/1.1-Digital_Media_Minor_Captstone_Project.jpg "Digital Media Capstone Project")
+![EMDM Student Work](./2-Research/3-Other/1.2-StudentProject_Lindsey_Hartman_Pyrrha.jpg "Lindsey Hartman's Pyrrha")
+![EMDM Student Work](./2-Research/3-Other/1.3-StudentProject_Lindsey_Hartman_Pyrrha2.jpg "Lindsey Hartman's Pyrrha")
+![EMDM Student Work](./2-Research/3-Other/1.4-StudentProject_Yemin_Oh_NIME_Performance.jpg "Yemin Oh performing at NIME")
+![EMDM Student Work](./2-Research/3-Other/1.5-StudentProject_Andrew_Pfalz_Vane.jpg "Vane Installation by Andrew Pfalz")
 
 
+## Sample Syllabi
 
+- [Syllabi-Advanced Programming in MaxMSP](./4-Teaching/Syllabi/Advanced-Programming-in-Max-MUS-7746-4746.pdf "Advanced Programming in MaxMSP")
+- [Syllabi-MUS 7745 Electronic Instruments](./4-Teaching/Syllabi/Course-Outline-Electronic-Instruments.pdf)
+- [Syllabi-MUS 7745 Interaction Design](./4-Teaching/Syllabi/MUS7745-Music-Interaction-Design-Course-Outline.pdf)
+- [Syllabi-MUS 7746 Mobile Music](./4-Teaching/Syllabi/Mobile-Music-MUS-7746-Seminar-in-EMDM.pdf)
+- [Syllabi-History of Electroacoustic Music](./4-Teaching/Syllabi/MUS-7747-Fall-2013-Syllabus.pdf)
+- [Syllabi-MUS 4745 Computer Music in MaxMSP 2010](./4-Teaching/Syllabi/Music4745_Syllabus_F10.pdf "MUS 4745 Computer Music in MaxMSP 2010")
+- [Syllabi-MUS 4745 Computer Music in MaxMSP 2011](./4-Teaching/Syllabi/Music4745_Syllabus_F11.2.pdf "MUS 4745 Computer Music in MaxMSP 2011")
+- [Syllabi-MUS 4745 Computer Music in MaxMSP 2012](./4-Teaching/Syllabi/Mus4745_Syllabus_F12.pdf "MUS 4745 Computer Music in MaxMSP 2012")
+- [Syllabi-ART 4059 Digital Media Capstone](./4-Teaching/Syllabi/Syllabus-ART4059-Spring-2012.pdf "ART 4059 Digital Media Capstone")
 
 
 
