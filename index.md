@@ -5,7 +5,7 @@ email: jtallison@lsu.edu
 logo: ./Other/emdm_pics/EMDM_Hemi.jpg
 -->
 
-# Jesse Allison Portfolio
+# Jesse Allison – Portfolio
 2023
 
 
@@ -21,39 +21,78 @@ logo: ./Other/emdm_pics/EMDM_Hemi.jpg
 >
 >> <!-- style="text-align: center;"--> [emdm.lsu.edu](https://emdm.lsu.edu) \| [allisonic.com](https://allisonic.com) \| [lsupathways.org](https://lsupathways.org)
 
+----
+
 Associate Professor and coordinator of the Experimental Music & Digital Media program at LSU. Holding a joint appointment in the School of Music and the Cultural Computing focus area of the Center for Computation & Technology, my position functions as a research and collaboration catalyst into ways that technology can expand what is possible in the arts.  As an artist, my work and research has been disseminated around the globe through live performance art, interactive installations, virtual and hybrid worlds installations, publications and presentations.
 
 Among current priorities are the composition of works exploring artistic uses for extended computer control, developing new interactions with and through technology, and teaching others to become pioneers in the field of interactive sonic art.  Please see the Papers, Installations, and Industry Experience sections below for a partial list of work in this area. 
 
 In collaboration with the LSU Cain Center for STEM Literacy, I developed the statewide STEM Pathway in Digital Design & Emergent Media which provides students and teachers across Louisiana the curriculum, training and experience integrating creativity with technology to make new media works.
 
-
 This site contains a portfolio of work at LSU from August 2010 to July 2023. It is not comprehensive, but shows a depth and breadth of activity that has helped the LSU EMDM program to become well reputed and highly active internationally. 
- 
+
+----
+
+[![Allison CV](./Allison-cv.png "__Curriculum Vitae__")](./Jesse-Allison-CV-for-External-Review.pdf)
 
 ---- 
 
 # Sonic Art
 
+Sonic Art is the catch-all phrase that I use to describe art incorporating audio waves.  I personally approach everything as music composition in terms of organizing sound into consonance and dissonance, conflict and resolution, stasis and flow.  Sound is inherently a time based medium and 
+
+In the next few pages you will see artworks approached as traditional music performance, experiential events or installations, web based tools, computer instruments, and even pieces bringing the audience into the performance through their own mobile devices. Below is a set of categories that the art falls into. You will find that a lot of these concepts overlap in the artwork. Most pieces have been documented in their primary category. Occasionally a piece will be mentioned in a category with a link to the full documentation elsewhere.
+
+- [Interactive Composition](#interactive-composition)
+- [Acousmatic Works](#acousmatic-works)
+- [Installations](#installation)
+- [Sonifications](#sonification)
+- [Participative Works](#participative-works)
+- [Physical Theater](#physical-theater)
+
 ## Interactive Composition
+
+The design of interactive computer systems allows for sonic artists to extend the limits of a musical instrument. This may be by expanding the timbral palette with processing, extend the tessitura with pitch shifting, extend polyphony with sampling, delay lines and much, much more.  
+
+In cases extending an acoustic instrument, the performer must learn the augmented instrument's abilities and behaviors so that a composition can be performed. Some augmented instruments lend themselves to improvisation, others towards very specific performance instructions to achieve the desired results. In both cases, an extension to the written musical language of notation has to be devised and communicated. 
+
+In some cases the computer functions as a meta-instrument – a collection of physical, virtual or metaphysical inputs mapped onto a synthesis engine creating an instrument that can be performed. With changes in software, peripherals and synthesis, every piece can be a different instrument. When composing for Laptop Orchestra or Mobile App Orchestra, the first hurdle to get over is teaching the new instrument to the performers. Only after the instrument is understood and practiced can a composition be learned and rehearsed. 
 
 ### _criticalMass\|Media_
 2012
 
+for Saxophone and obtuse media
+
+_______Griffen Campbell, saxophone
+
+Our society's mass communications are designed for conveying entertainment that brings viewers back for more.  Once a media source reaches a critical mass of attraction and influence, it flourishes.  Below that point, it just becomes another Nielsen casualty.  This sets up a difficult balance in media that is intended to bring knowledge and understanding, such as news and documentaries.  The informational can be pushed towards sensational in an attempt to reach and maintain critical mass.  
+
+_criticalMass|Media_ is a composition for Saxophone and Interactive Electronics w/ optional realtime video.  It was composed for Griffin Campbell and performed at the North American Saxophone Association, Leeds, SEAMUS and more. 
+
+----
 
 !?[CriticalMassMedia Video](./1-Sonic_Art/1-Interactive_Composition/1.7-CritMass-Video.mp4 "Video version produced for screening at the 2020 Manship event") 
 
-?[Recording](./1-Sonic_Art/1-Interactive_Composition/1.2-criticalMass_Media_MarchStereoMix.mp3)
+----
+
+?[Recording](./1-Sonic_Art/1-Interactive_Composition/1.2-criticalMass_Media_MarchStereoMix.mp3 "Performance by Griff Campbell 2012")
 
 ![Social Dissorder exhibit opening](./1-Sonic_Art/1-Interactive_Composition/1.5-critMass_SocialDisOrder_Opening.jpg "Social DisOrder exhibit opening")
 ![Social DisOrder prep](./1-Sonic_Art/1-Interactive_Composition/1.6-socDisOrder_Jesse_&_Griff.jpg "Social DisOrder prep")
 ![Griff Campbell with live video](./1-Sonic_Art/1-Interactive_Composition/1.3-critMass_SEAMUS_video.jpg "Griff Campbell with live video")
 ![SEAMUS Performance](./1-Sonic_Art/1-Interactive_Composition/1.4-critMass_SEAMUS.jpg "SEAMUS Performance")
 
+----
+
 [![score](./1-Sonic_Art/1-Interactive_Composition/1.0-criticalMass-Media-score-cover.png "Score for criticalMass\|Media")](./1-Sonic_Art/1-Interactive_Composition/1.1-criticalMass-Media.pdf)
 
 
+
 ### _Vision\|Sight_
+
+for computer quintet and side-eye
+
+_______Laptop Orchestra of Louisiana, computers
 
 !?[Video](./1-Sonic_Art/1-Interactive_Composition/2.1-Vision.mp4 "Vision\|Sight performance at the Perception event at the Manship Theatre 2011.")
 
@@ -62,12 +101,28 @@ This site contains a portfolio of work at LSU from August 2010 to July 2023. It 
 
 ### _Nocturne_
 
+for Glockenspiel, computer and projection
+
+_______Brett Dietz, glockenspiel
+
+Nocturne is an algorithmic composition performed on the fly by the percussionist.  With only a few very simple stylistic guidelines, the performer interprets the pitches he sees and how they are presented to him.  With the computer as partial composer handling note selection, processing, and stylistic choices, my role has become the creator of the system out of which the composition arises. Guidelines are set for the musical decisions and framework for the structure of the piece so that no matter what the computer chooses to do, the work will unfold somewhat in the manner that was envisioned.  
+
+This Nocturne is composed as a series of Vigils - defined as “a period of purposeful sleeplessness, an occasion for devotional watching, or an observance.”  It was composed during the impending arrival of a friend's first child.  As such, it is dedicated to the best of all sleepless nights.
+
+
 ?[Recording from CD Nocturne by Brett William Dietz](./1-Sonic_Art/1-Interactive_Composition/3.1-Nocturne_CD.mp3 "Recording from CD Nocturne by Brett William Dietz")
 
 ![Image of Album Cover](./1-Sonic_Art/1-Interactive_Composition/3.2-Nocturne_CD.jpg "Nocturne Album Cover")
 
 
 ### _Vessel of Meditation_
+
+for Singing Bowls and Computer
+
+_______Jesse Allison, singing bowls
+
+Vessel of Meditation is a performance of singing bowls and real-time processing through MaxMSP and Jamoma.  Prayer Bowls (also known as 'Himalayan bowls' or 'Singing Bowls) are a type of bell classified as a standing bell – the sides and rim of singing bowls vibrate to produce sound. Traditionally used throughout Asia as part of Bön and Tantric Buddhist sadhana, today they are employed worldwide both within and without these spiritual traditions, for meditation, relaxation, reflection, personal well-being and religious practice. As the singing bowl, however full of character, only produces a single pitch, this work has to tease out the character, reworking it into a real time voyage through this single, live sound.
+
 
 !?[Video](./1-Sonic_Art/1-Interactive_Composition/4.1-Vessel_of_Meditation_ICMC_2011.mp4 "Vessel of Meditation Performance at ICMC 2011 – Huddersfield, UK")
 
@@ -85,12 +140,21 @@ Many of my works fall under the broad category of Fixed Media and tend to be Aco
 
 ### _What's in a Name?_
 
+In preparing for a collaboration on The Cleaning Agent with dancer/actor _Margaret Kemp_ and digital artist _Derick Ostrenko_, we gathered the recordings of many of the Louisiana State University janitorial staff simply stating their names. This work is a recording from a live processing performance based solely on the recording of a single person stating their name — Randall Williams. It becomes a succinct de-construction of the name revealing musical fragments and patterns hidden inside.  
+
 ?[Recording of What's in a Name?](./1-Sonic_Art/2-Acousmatic_Works/1-Whats_in_a_Name.mp3 "_What's in a Name?_")
 
 ### _Of Human Utterance: Humor_
 
+The first recordings made at Louisiana State University’s new Digital Media Center recording studio were not of sophisticated contemporary works for acoustic instrument or an experimental sonic environment built from micro-controllers and sensors — it was giggles.  Specifically the giggling and laughter of my four children Gwenyth, Cade, Damien, and Dae, while I cleaned and worked on getting the space in better order.  I’ll admit, a few tickles helped prime the pump.  A year later, this piece bubbled up from those initial recordings and serves as a reminder to how contagious smiles can be.  
+
 ?[_Of Human Utterance: Humor_](./1-Sonic_Art/2-Acousmatic_Works/2-Of_Human_Utterance_Humor.mp3 "_Of Human Utterance: Humor_")
 
+### _Fleeting_
+
+I flit, I fly.   
+
+?[_Fleeting_](1-Sonic_Art/2-Acousmatic_Works/Fleeting.mp3 "_Fleeting_ 200")
 
 </section>
 
@@ -124,7 +188,7 @@ Humming Mississippi - (Jesse Allison and Derick Ostrenko) an interactive sound i
 
 Jesse Allison, Derick Ostrenko and Vincent Cellucci – an interactive sound and video installation of Diamonds in Dystopia.   Exhibited at the Ogden Museum of Contemporary Art in New Orleans in 2017.  
 
-See detail below: [Diamonds in Dystopia](#diamonds-in-dystopia)
+See more detail in participative work below: [Diamonds in Dystopia](#diamonds-in-dystopia)
 
 
 
@@ -132,23 +196,33 @@ See detail below: [Diamonds in Dystopia](#diamonds-in-dystopia)
 
 <section>
 
-
 ### _Displaced Resonance_
 
 Jesse Allison, Michael Pounds, John Fillwalk – an interactive installation utilizing infrared tracking, acoustic resonance, computer controlled lighting, and an interactive array of speaker modules. 2008–2010
 
 ![Displaced Resonance](./1-Sonic_Art/3-Installation/3.1-Displaced_Resonance_SEAMUS.jpg "Installation of Displaced Resonance at SEAMUS 2009")
 
+----
+
 ### _Flickr Gettr_
 
 Jesse Allison & John Fillwalk – an Extended Reality image browser.  The piece is a novel way of experiencing and traversing the online database of images at Flickr. Interactivity designed through Second Life interface, web app, mobile phone app, voice response, and touch screen kiosk in different incarnations. Displayed at various galleries in Second Life, in a cave environment at Techfest Mumbai, and the IUPUI Intermedia Festival. 2008-2011
 
-<!-- ![Flickr Gettr](./1-Sonic_Art/3-Installation/) -->
+![Flickr Gettr IUPUI](./1-Sonic_Art/5-Participative-Works/flickr_gettr_iupui-interface.jpg "FlickrGettr at the IUPUI Intermedia Festival")
+![Flickr Gettr screens](./1-Sonic_Art/5-Participative-Works/flickr_gettr_iupui-screens.jpg "FlickrGettr Screens at the IUPUI Intermedia Festival")
+![Flickr Gettr setup](./1-Sonic_Art/5-Participative-Works/flickr_gettr_iupui-setup.jpg "Setup for the Intermedia Festival")
+![Flickr Gettr touchscreen](./1-Sonic_Art/5-Participative-Works/flickr_gettr_iupui-touchscreen.jpg "Touchscreen for FlickrGettr")
+![Flickr Gettr backstage](./1-Sonic_Art/5-Participative-Works/flickr_gettr_iupui-backstage.jpg)
+
+.
+
+----
 
 ### _Final Wisdom_
 
 Jesse Allison & John Fillwalk – an interactive video poetry piece incorporating haptic feedback and a surround sound environment.  The piece used thermal video tracking and capacitive sensing to allow participants to touch the video projected on to memory foam, controlling the piece and leaving their imprint on the work. Created for the exhibition at the Siggraph 2010 Art exhibition in Los Angeles.
 
+.
 
 </section>
 
@@ -159,6 +233,13 @@ Jesse Allison & John Fillwalk – an interactive video poetry piece incorporatin
 
 ## Sonification
 
+Recording of data has been a human endeavor for almost as long as we have been human. Writings, notation, scientific samples, recording audio, taking photographs, lidar scans, spectrographs, measurements... - all of these are encodings of information. Much like visualizations of data, Sonifications manipulate and map the data into something that can be listened to. If these mappings are onto musical structures like pitch, harmony, rhythm, it is understood as a musification of the data. 
+
+All of these are valuable and viable ways to interpret data into sound. The artistry comes through the meaning of the data and its translation into the meaning of the music or sonic art. It may enhance, obscure, elucidate, underscore or entrance and in so doing, help us to understand the information at the root of the data. Most of my computational work has some aspect of data gathering, mapping and sonifying, but the next few examples are explicitly sonifications and musifications. 
+
+For a presentation on the process of sonification visit [In Vivo In Silica](#in-vivo-in-silico) below.
+
+
 ### _The Moon_
 
 Robert Kooima & Jesse Allison
@@ -167,11 +248,31 @@ Scored 4k video rendering of visualization of the moon.
 
 !?[The Moon](./1-Sonic_Art/4-Sonification/1.1-THE_MOON.mp4 "The Moon by Robert Kooima and Jesse Allison")
 
+.
+
 ### _Humming Mississippi_
 
 Receiving and sonifying a live feed of data from an NOAA bouy on the Mississippi River.
 
 Visit the [installation](#installation) section for documentation
+
+![Humming Miss](./1-Sonic_Art/3-Installation/1.3-HummingMississippi_Full.jpg)
+
+.
+
+### In vivo In silico
+
+_In vivo In silico: Fundulus Gratis_
+
+Sonification of fish heart data, 16 channel fixed media, 2023. A collaboration with the lab of Dr. Benjamin Dubansky and the EcoSystemic Sound Lab.
+
+?[In Vivo In Silico](./1-Sonic_Art/4-Sonification/in-vivo-in-silico.2.mp3 "Stereo Rendering of IVIS: Fundulus Gratis")
+
+----
+
+!?[Sonification Explanation](./1-Sonic_Art/4-Sonification/Allison-Data-Sonification-Musification.mp4 "Explaining the Sonification Process for In Vivo In Silica: Fundulus Gratis")
+
+.
 
 ### _TEDxLSU_
 
@@ -179,22 +280,19 @@ TEDxLSU talk on interacting with our Sonic Environment – Sonic Interventions
 
 !?[TEDxLSU talk on Sonic Interventions](https://www.youtube.com/watch?v=YXNO9N98rHc)
 
+----
+
 ![TEDxLSU](./1-Sonic_Art/4-Sonification/3.2-TEDxLSU-Talk.jpg)
 
-
-### In vivo In silico: Fundulus Gratis
-
-Sonification of fish heart data, 16 channel fixed media, 2023. A collaboration with the lab of Dr. Benjamin Dubansky and the EcoSystemic Sound Lab.
-
-?[In Vivo In Silico](./1-Sonic_Art/4-Sonification/in-vivo-in-silico.2.mp3)
-
-
+.
 
 
 
 
 
 ## Participative Works
+
+
 
 ### _Gravity\|Density_
 
@@ -223,12 +321,20 @@ Jesse Allison, Derick Ostrenko and Vincent Cellucci
 _Diamonds in Dystopia_ is an interactive, live-streaming poetry web app that takes the audience through the sensory decisions and experience of creating a poem collectively. The audience acts as collaborator by sending word selections that resonate with individual users by tapping them on their mobiles to trigger Markov chain reactions, creatively data mining 2500+ TED talks to send an improvisational stanza and audio effects as a performance enhancer to the poet on stage. The individual taps coming from the audience also trigger synthesized audio effects at varying pitches to create a musical experience as well as contributing to the visual projection of the poem.
 
 Created by Vincent A. Cellucci (poet and CxC Art + Design Coordinator), Jesse Allison (Professor of Experimental Music), and Derick Ostenko (Professor of Digital Art), the app uses advanced coding techniques to aggregate TED Talk transcripts as found text to generate a collective conscious sound installation and interactive web app from a foundational poem that Cellucci created using the same Markov chains creative process, which enables succinct recombination of massive amounts of language as source material. The app creators are interested in creative data mining and incorporating interactive media into performances that challenge people’s perceptions and expectations for the mediums of music, digital art and design, and poetry. Why? Because we’re pushing the traditional boundaries of technology, entertainment, and design (TED).
-  
+
+----
+
 [diamonds.emdm.io](https://diamonds.emdm.io)
+
+----
 
 !?[NIME 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-in-Dystopia.mp4 "Overview of Diamonds in Dystopia.")
 
+----
+
 !?[TEDxLSU 2017 Video](./1-Sonic_Art/5-Participative-Works/Diamonds-TEDx.mp4 "Performance of Diamonds in Dystopia at TEDxLSU 2016")
+
+.
 
 ### _Causeway_
 
@@ -236,14 +342,19 @@ _Causeway_ is an interactive poetry app and performance written by Vincent Cellu
 
 [causeway.emdm.io](https://causeway.emdm.io)
 
+----
 
 !?[Causeway \@ NIME 2016 Brisbane](./1-Sonic_Art/5-Participative-Works/Causeway-NIME2016.mp4 "Performance of Causeway at NIME 2016")
+
+.
 
 ### _No Peace_
 
 No Peace – interactive, collective website experience, 2023. 
 
 [No Peace Website](https://peace.emdm.io)
+
+----
 
 ![No Peace](./1-Sonic_Art/5-Participative-Works/2-no-peace-info-redacted-crop.png)
 ![No Peace](./1-Sonic_Art/5-Participative-Works/3-no-peace-begin-1.png)
@@ -257,17 +368,101 @@ No Peace – interactive, collective website experience, 2023.
 ![No Peace](./1-Sonic_Art/5-Participative-Works/11-no-peace-call.png)
 ![No Peace](./1-Sonic_Art/5-Participative-Works/12-no-peace-end.png)
 
+----
 
 !?[No Peace](./1-Sonic_Art/5-Participative-Works/no-peace.mp4)
 
+----
+
 ![No Peace Audience](./1-Sonic_Art/5-Participative-Works/no-peace-bright-wide.jpg "Audience at the Premier at the 2023 Han & Heung Festival")
 
-
-
+.
 
 ## Physical Theater
 
-### _Dream Logos_
+LSU has an excellent physical theatre area let by Nick Erickson which has been an envigorating space to create interactive, theatrical performances –  music composition and live performance, building interactive systems and interactive visualization and projection.
+
+I have had the pleasure to create work with the group for the physical theatre showcase, two shows at the Edinburgh Fringe in 2018 and 2022, live streamed aerial silk performance during the pandemic and a reopenning of live performance post-pandemic in May of 2021. 
+
+### _Dream Logos 2018_
+
+In 2018 I was one of four faculty members to lead a student study abroad program to perform a new work at the Edinburgh Fringe Festival.  Development of the work began in Fall of 2017 and I spearheaded technical development, music composition, live music performance, video production, dancer and physical movement tracking, and live visualizations and projection mapping. The work was further developed at Vendetta Dance Studios in France and performed for three weeks at the Fringe. 
+
+__2018 Dream Logos Performance__
+
+![Dream Logos 2018 DL-assembly-line](./Physical-Theatre/Logos18/DL-assembly-line.jpg "Dream Logos DL-assembly-line")
+![Dream Logos 2018 DL-box-explosion](./Physical-Theatre/Logos18/DL-box-explosion.jpg "Dream Logos DL-box-explosion")
+![Dream Logos 2018 DL-calypso](./Physical-Theatre/Logos18/DL-calypso.jpg "Dream Logos DL-calypso")
+![Dream Logos 2018 DL-cone](./Physical-Theatre/Logos18/DL-cone.jpg "Dream Logos DL-cone")
+![Dream Logos 2018 DL-enchanted](./Physical-Theatre/Logos18/DL-enchanted.jpg "Dream Logos DL-enchanted")
+![Dream Logos 2018 DL-firing-maniac](./Physical-Theatre/Logos18/DL-firing-maniac.jpg "Dream Logos DL-firing-maniac")
+![Dream Logos 2018 DL-madness-2](./Physical-Theatre/Logos18/DL-madness-2.jpg "Dream Logos DL-madness-2")
+![Dream Logos 2018 DL-madness](./Physical-Theatre/Logos18/DL-madness.jpg "Dream Logos DL-madness")
+![Dream Logos 2018 DL-minions](./Physical-Theatre/Logos18/DL-minions.jpg "Dream Logos DL-minions")
+![Dream Logos 2018 DL-penelope](./Physical-Theatre/Logos18/DL-penelope.jpg "Dream Logos DL-penelope")
+![Dream Logos 2018 DL-pilot-2](./Physical-Theatre/Logos18/DL-pilot-2.jpg "Dream Logos DL-pilot-2")
+![Dream Logos 2018 DL-pilot-dismembered](./Physical-Theatre/Logos18/DL-pilot-dismembered.jpg "Dream Logos DL-pilot-dismembered")
+![Dream Logos 2018 DL-pilot](./Physical-Theatre/Logos18/DL-pilot.jpg "Dream Logos DL-pilot")
+![Dream Logos 2018 DL-rave](./Physical-Theatre/Logos18/DL-rave.jpg "Dream Logos DL-rave")
+![Dream Logos 2018 DL-resurection](./Physical-Theatre/Logos18/DL-resurection.jpg "Dream Logos DL-resurection")
+![Dream Logos 2018 DL-snake-circle](./Physical-Theatre/Logos18/DL-snake-circle.jpg "Dream Logos DL-snake-circle")
+![Dream Logos 2018 DL-snakes](./Physical-Theatre/Logos18/DL-snakes.jpg "Dream Logos DL-snakes")
+![Dream Logos 2018 DL-take-your-heart](./Physical-Theatre/Logos18/DL-take-your-heart.jpg "Dream Logos DL-take-your-heart")
+![Dream Logos 2018 DL-thanks](./Physical-Theatre/Logos18/DL-thanks.jpg "Dream Logos DL-thanks")
+![Dream Logos 2018 DL-the-letter](./Physical-Theatre/Logos18/DL-the-letter.jpg "Dream Logos DL-the-letter")
+![Dream Logos 2018 DL-theo-empowered](./Physical-Theatre/Logos18/DL-theo-empowered.jpg "Dream Logos DL-theo-empowered")
+![Dream Logos 2018 DL-theo-remembered](./Physical-Theatre/Logos18/DL-theo-remembered.jpg "Dream Logos DL-theo-remembered")
+![Dream Logos 2018 DL-theo-rises](./Physical-Theatre/Logos18/DL-theo-rises.jpg "Dream Logos DL-theo-rises")
+![Dream Logos 2018 DL-those-eyes](./Physical-Theatre/Logos18/DL-those-eyes.jpg "Dream Logos DL-those-eyes")
+![Dream Logos 2018 DL-tied-up](./Physical-Theatre/Logos18/DL-tied-up.jpg "Dream Logos DL-tied-up")
+![Dream Logos 2018 DL-turned-upside-down](./Physical-Theatre/Logos18/DL-turned-upside-down.jpg "Dream Logos DL-turned-upside-down")
+![Dream Logos 2018 DL-while-i-sleep](./Physical-Theatre/Logos18/DL-while-i-sleep.jpg "Dream Logos DL-while-i-sleep")
+![Dream Logos 2018 DL-writing](./Physical-Theatre/Logos18/DL-writing.jpg "Dream Logos DL-writing")
+![Dream Logos 2018 Logos-cone](./Physical-Theatre/Logos18/Logos-cone.jpg "Dream Logos Logos-cone")
+![Dream Logos 2018 Madness-above](./Physical-Theatre/Logos18/Madness_above.jpg "Dream Logos Madness_above")
+![Dream Logos 2018 Madness-front](./Physical-Theatre/Logos18/Madness_front.jpg "Dream Logos Madness_front")
+![Dream Logos 2018 Madness-left](./Physical-Theatre/Logos18/Madness_left.jpg "Dream Logos Madness_left")
+![Dream Logos 2018 Madness-writing](./Physical-Theatre/Logos18/Madness_writing.jpg "Dream Logos Madness_writing")
+![Dream Logos 2018 Minion](./Physical-Theatre/Logos18/Minion.jpg "Dream Logos Minion")
+![Dream Logos 2018 Minion-Theo](./Physical-Theatre/Logos18/Minion_Theo.jpg "Dream Logos Minion_Theo")
+![Dream Logos 2018 Minions](./Physical-Theatre/Logos18/Minions.jpg "Dream Logos Minions")
+![Dream Logos 2018 Pilot-hands](./Physical-Theatre/Logos18/Pilot_hands.jpg "Dream Logos Pilot_hands")
+![Dream Logos 2018 Pilot-planet](./Physical-Theatre/Logos18/Pilot_planet.jpg "Dream Logos Pilot_planet")
+![Dream Logos 2018 Snake-bite](./Physical-Theatre/Logos18/Snake_bite.jpg "Dream Logos Snake_bite")
+![Dream Logos 2018 Snake-bite-1](./Physical-Theatre/Logos18/Snake_bite_1.jpg "Dream Logos Snake_bite_1")
+![Dream Logos 2018 Snake-bite-2](./Physical-Theatre/Logos18/Snake_bite_2.jpg "Dream Logos Snake_bite_2")
+![Dream Logos 2018 Snake-bite-3](./Physical-Theatre/Logos18/Snake_bite_3.jpg "Dream Logos Snake_bite_3")
+![Dream Logos 2018 Snake-right](./Physical-Theatre/Logos18/Snake_right.jpg "Dream Logos Snake_right")
+![Dream Logos 2018 Snake-still](./Physical-Theatre/Logos18/Snake_still.jpg "Dream Logos Snake_still")
+![Dream Logos 2018 Snake-strike](./Physical-Theatre/Logos18/Snake_strike.jpg "Dream Logos Snake_strike")
+![Dream Logos 2018 Theo-Penelope](./Physical-Theatre/Logos18/Theo_Penelope.jpg "Dream Logos Theo_Penelope")
+![Dream Logos 2018 Theo-dismembered](./Physical-Theatre/Logos18/Theo_dismembered.jpg "Dream Logos Theo_dismembered")
+![Dream Logos 2018 Theo-torso](./Physical-Theatre/Logos18/Theo_torso.jpg "Dream Logos Theo_torso")
+![Dream Logos 2018 theo-box](./Physical-Theatre/Logos18/theo_box.jpg "Dream Logos theo_box")
+
+.
+
+### _Dream Logos 2022_
+
+In 2022 a whole new set of dream sequences were developed and fashioned into a 50 minute performance. 
+
+__2022 Dream Logos Performance__
+
+Images from performance at the Edinburgh Fringe Festival
+
+![Dream Logos 2022 Aerial-spin](./Physical-Theatre/Logos22/Logos22-Aerial-spin.jpg "Dream Logos Aerial-spin")
+![Dream Logos 2022 curtain-opens](./Physical-Theatre/Logos22/Logos22-curtain-opens.jpg "Dream Logos curtain-opens")
+![Dream Logos 2022 grandma-talk](./Physical-Theatre/Logos22/Logos22-grandma-talk.jpg "Dream Logos grandma-talk")
+![Dream Logos 2022 hanging-up](./Physical-Theatre/Logos22/Logos22-hanging-up.jpg "Dream Logos hanging-up")
+![Dream Logos 2022 insomnia](./Physical-Theatre/Logos22/Logos22-insomnia.jpg "Dream Logos insomnia")
+![Dream Logos 2022 inverted](./Physical-Theatre/Logos22/Logos22-inverted.jpg "Dream Logos inverted")
+![Dream Logos 2022 lift](./Physical-Theatre/Logos22/Logos22-lift.jpg "Dream Logos lift")
+![Dream Logos 2022 reflecting](./Physical-Theatre/Logos22/Logos22-reflecting.jpg "Dream Logos reflecting")
+![Dream Logos 2022 shadowLonging](./Physical-Theatre/Logos22/Logos22-shadowLonging.jpg "Dream Logos shadowLonging")
+![Dream Logos 2022 twirl](./Physical-Theatre/Logos22/Logos22-twirl.jpg "Dream Logos twirl")
+![Dream Logos 2022 wrapped](./Physical-Theatre/Logos22/Logos22-wrapped.jpg "Dream Logos wrapped")
+
+.
 
 
 ### _Light Pushes Through_
