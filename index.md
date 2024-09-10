@@ -6,7 +6,7 @@ logo: ./Other/emdm_pics/EMDM_Hemi.jpg
 -->
 
 # Jesse Allison – Portfolio
-2023
+2024
 
 
 >> <!-- style="text-align: center;"-->[Interactive Media Artist](#Installation) \| [Sonic Artist](#Sonic-Art) \| Inventor \| Hybrid Worlds Artist
@@ -29,13 +29,18 @@ Among current priorities are the composition of works exploring artistic uses fo
 
 In collaboration with the LSU Cain Center for STEM Literacy, I developed the statewide STEM Pathway in Digital Design & Emergent Media which provides students and teachers across Louisiana the curriculum, training and experience integrating creativity with technology to make new media works.
 
-This site contains a portfolio of work at LSU from August 2010 to July 2023. It is not comprehensive, but shows a depth and breadth of activity that has helped the LSU EMDM program to become well reputed and highly active internationally. 
+This site contains a portfolio of work at LSU from August 2010 to July 2024. It is not comprehensive, but shows a depth and breadth of activity that has helped the LSU EMDM program to become well reputed and highly active internationally. 
 
 ----
 
 [![Allison CV](./Allison-cv.png "__Curriculum Vitae__")](./Jesse-Allison-CV-for-External-Review.pdf)
 
+----
+
+[![Allison CV](./Allison-ps36-t.png "__PS36-T Vitae__")](./Allison-PS36-T_2024-3.0.pdf)
+
 ---- 
+
 
 # Sonic Art
 
@@ -798,7 +803,7 @@ I have overseen the development of the Liberty Magnet High Digital Media Academy
 
 ----
 
-!?[DDEM](./DDEM/DSHS%20STEM%20Class%20Offerings%20-%20Digital%20Storytelling-2WfrmUAQTsc.mp4 "Denham Springs High School Digital Storytelling Class")
+!?[DDEM](./DDEM/DSHS-STEM-Class-Offerings-Digital-Storytelling-2WfrmUAQTsc.mp4 "Denham Springs High School Digital Storytelling Class")
 
 
 ### EMDM Academy
@@ -827,9 +832,9 @@ Week long summer camp for ~25 middle school girls.
 ![EMDM Outreach Activities](./3-Service/3-Outreach/2.4-Girls_Rock_Rehearse_with_score.jpg)
 ![EMDM Outreach Activities](./3-Service/3-Outreach/2.5-Girls_Rock_Rehearse.jpg)
 
-!?[Girls Rock Space Sonification Video](./3-Service/3-Outreach/2.6-Girls%20Rock%20Sonification%20Sample.mp4 "Sonification and Musification to NASA space visualisations at Girls Rock camp")
+!?[Girls Rock Space Sonification Video](./3-Service/3-Outreach/2.6-Girls-Rock-Sonification-Sample.mp4 "Sonification and Musification to NASA space visualisations at Girls Rock camp")
 
-!?[Girls Rock Underwater Musification Video](./3-Service/3-Outreach/2.7-Girls%20Rock%202015.mp4 "Musification for the Sea")
+!?[Girls Rock Underwater Musification Video](./3-Service/3-Outreach/2.7-Girls-Rock-2015.mp4 "Musification for the Sea")
 
 ![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-215.jpg)
 ![2015 Girls Rock Pics](./3-Service/3-Outreach/GirlsRock2015/2015GirlsRock-397.jpg)
@@ -865,11 +870,160 @@ Programming Music
 
 # Teaching
 
-## MUS 7745 Case Study
+## MUS 7745 Case Study – Music Interaction Design
+
+
+
+__Outline__
+
+This course will focus on music interaction design as achieved through a variety of human/ computer interface techniques. Discussion of design will focus around the concept of instruments and be developed through the MaxMSP programming environment in conjunction with sensors, and other electronics, microcontrollers, and video cameras and contact microphones utilizing video and audio tracking techniques. The course will revolve around creating novel instruments for musical interaction, composing and performing with those instruments.
+
+- Standard devices for interaction - HID, Audio Cubes, MIDI
+- Use of Mobile Devices for Interface
+- Video and Audio Tracking
+- Creating your own interface through microcontrollers
+
+Course Outline: [Music Interaction Design](./4-Teaching/MUS7745-Case-Study/1-MUS7745-Music-Interaction-Design-Course-Outline.pdf)
+
+
+__Post Concert Review__
+
+Perform a post concert review of your contributions to the 2 (or 3) interactive works that you performed in. This should be an in depth evaluation between 4-8 pages in total length (2-4 pages for those who created the instruments). Review the video of the performance posted on Moodle and reference any events based on the time of the event on the video. Incorporate any images that you feel would assist in understanding your views. Please take your time with this evaluation and incorporate thoughtful discussions in light of the readings and discussion that we have had thus far in class. You may focus your thoughts around the following suggested topics, but should taylor your writing around the unique properties of each piece/instrument.
+
+[Full Assignment Here](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Post-Concert-Review.pdf)
+
+Student responses with feedback: 
+[Student-1](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/ "Student 1 Response"), 
+[Student-2](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Chad-E-Hughes-Computer-Music-paper-01.docx "Student 2  Response"), 
+[Student-3](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Conlin-Review.pdf "Student 3 Response"), 
+[Student-4](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Hartman_Concert_Review.docx "Student 4 Response"), 
+[Student-5](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Holmes-concertinstrument-review.pdf "Student 5  Response"), 
+[Student-6](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Mitchell-Concert-Review.docx "Student 6 Response"), 
+[Student-7](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/Post-Concert-Review-2-21-2013-Stokes.docx "Student 7  Response"), 
+[Student-8](./4-Teaching/MUS7745-Case-Study/2-Post-Mid-Term-Concert-Reviews/sungho-kim-post-concert-review.docx "Student 8  Response")
+
+----
+
+__Final Project__
+
+Design an instrument that involves one or more sensors mounted mechanically to provide for physical interaction. Capture the sensor data for use in Max. Devise an appropriate mapping scheme to join the gestural data into a sound production engine.
+This instrument will be used in a collaborative composition/performance to be performed at a lunch time concert at the north courtyard of the Engineering Department in Patrick F. Taylor Hall as part of the EnOvation Initiative on campus.
+
+[Full Final Project Assignment](./4-Teaching/MUS7745-Case-Study/3-Final-Project.pdf)
+
+__Instrument Design Documents__
+
+Drawing, diagram, and/or a schematic of the instrument labeling important design aspects. You must show the physical construction and electrical schematic. Also discuss the design of the instrument, how it will be played, and the opportunities for performance that it affords.
+
+Student Submissions: 
+[Student 1](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/CONLIN_CIRCUIT-1.pdf)
+[Student 2](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Chad-Hughes_17758_Chad-E-Hughes-Instrument-Design.docx)
+[Student 3](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Daniel-Holmes_34363_Holmes-instrument-design.pdf)
+[Student 4](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Hartman_Lucid-1.pdf)
+[Student 5](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Joshua-Carver_12148_Color-wheel-design-document.docx)
+[Student 6](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Michael-Mitchell)
+[Student 7](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Samuel-Stokes_30728_Stokes-Instrument-Design-Document.pdf)
+[Student 8](./4-Teaching/MUS7745-Case-Study/4-Final_Instrument_Design_Documents/Sung-Kim-12588-instrument-design-document.jpg)
+
+
+
+__Final Instrument Documentation__
+
+This must be web documentation of the entire project. Much like the first documentation, it will encompass an analysis of the instrument, discussion of the composition and performance, documentation of the performance, and a self-evaluation of the whole project complete with future directions/opportunities.
+
+Final project documentation with teacher feedback: 
+
+- [Final Project 1](./4-Teaching/MUS7745-Case-Study/6-Final-Project/Joshua-Carver-Color-Wheel.pdf)
+
+- [Final Project 2](./4-Teaching/MUS7745-Case-Study/6-Final-Project/L-Hartman-ATLAS.pdf)
+
+- [Final Project 3](./4-Teaching/MUS7745-Case-Study/6-Final-Project/Light-Slide-by-Danny-Holmes.pdf)
+
+- [Final Project 4](./4-Teaching/MUS7745-Case-Study/6-Final-Project/Lingh-Garden-by-Sungho-Kim.pdf)
+
+- [Final Project 5](./4-Teaching/MUS7745-Case-Study/6-Final-Project/Samuel-Stokes-Cube-cumber.pdf)
+
+- [Final Project 6](./4-Teaching/MUS7745-Case-Study/6-Final-Project/The-Electric-Plunger-by-Chad-Hughes.pdf)
+
+- [Final Project 7](./4-Teaching/MUS7745-Case-Study/6-Final-Project/The-Light-Box-by-Michael-Mitchell.pdf)
+
+- [Final Project 8](./4-Teaching/MUS7745-Case-Study/6-Final-Project/Tri-Axis-by-W-Conlin.pdf)
+
+
+
+__Concert at the EnOvation Concert in the College of Engineering Courtyard__
+
+A score must be created for the final performance. It can take any shape or form, but must take the project seriously. Like any good score it should convey the meaning of the music/sound that will be produced and provide adequate instruction for the performer.
+
+Performance at the enOvation concert will demonstrate the work that you have done this semester in musical interaction in technology. This will be fun.
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/Blue-Pinnacles-Stokes.mp4)
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/Obi-Wan-Scorns-Dinosaur-Hartman-Carver.mp4)
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/OnAir-Kim-Mitchell-Stokes.mp4)
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/Ritual-Holmes.mp4)
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/Voices-of-Passion-Kim.mp4)
+
+!?[Performance 1](./4-Teaching/MUS7745-Case-Study/5-Final-Concert-Videos/untitled-Conlin-Holmes-Hughes.mp4)
+
+
+__Final Exam__
+
+The Final exam is to write a position paper after reading _Semiconducting – Making Music After the Transistor_ – Nic Collins' Keynote speech at the Symposium on Technology and Aesthetics in May 2011
+
+[Nic Collins Keynote](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Nic-Collins-Semiconducting-Notam-Symposium.pdf)
+
+Final Exam Responses:  
+[Student 1](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Carver-Final-Response-Hardware-v-Software.docx)
+[Student 2](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Conlin_Final.pdf)
+[Student 3](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Final-Computer-Music-Chad-Hughes.docx)
+[Student 4](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Hartman_Final_Collins_Article.docx)
+[Student 5](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Holmes-final.pdf)
+[Student 6](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Mitchell-Response-to-Nicolas-Collins.docx)
+[Student 7](./4-Teaching/MUS7745-Case-Study/7-Final-Exam_Position-Paper-on-Nic-Collins/Samuel-Stokes-MUS-7745-final.docx)
+
+
 
 ## MUS 7746 Case Study - XR Performance
 
+The XR Performance class was taught in 2022 as a collaboration between MUS 7746 Seminar in Experimental Music and ART 4240 focusing on UnrealEngine. The pairing of performers, designers and technicians in a scaffolded creative endeavor led to remarkable projects exploring the concept of extended and mixed reality.
+
+You can explore the projects and their outcomes at the course website.
+
 [Collaborative Curriculum Site](https://dostrenko.notion.site/ART-4240-XR-Performance-Fall-2022-5b41c88bc35843299dd8d46f0a746c06?pvs=4)
+
+__Course Description__
+
+Performance and live events such as concerts, opening ceremonies, theatrical productions, and other spectacles are using light, sound, and emerging display technologies to extend reality in rapidly evolving ways. This course engages the intersection of electronic music, visualization, performer, and audience. We will focus on creating graphics, lighting, and illusion that respond and interact in real-time with music, sound, and performance on a large LED wall in LSU’s new XR Studio environment. Experimental and traditional tools for content creation will be explored as a part of the production pipeline such as Unreal Engine, Notch, and TouchDesigner. Other strategies for interaction and reaction such as motion capture, sensors, and computer vision will be covered. The course is project based and will entail a series of lessons that pave the way for original XR performances that combine physical stage and real-time electronic music and graphics.
+
+__Learning Outcomes__
+
+At the end of this course students will be able to...
+
+_Technical Competencies_
+
+- Demonstrate original projects dealing with current trends in XR
+- Use a game engine to assist in the creation of XR projects.
+- Create a digital twin of a physical object
+- Overlay digital information (digital thread) on physical objects
+- Create visuals for real-time performance.
+
+_General Competencies_
+
+- Speak and write effectively through medium-specific writing forms and speaking exercises.
+- Develop innovative, artistically and culturally relevant projects through a process of idea formulation, planning, researching, experimenting, producing, seeking feedback, and refining.
+- Work efficiently through adopting collaboration, project management and workflow skills.
+- Analyze and incorporate historical and contemporary ideas and strategies across various digital genres.
+
+
+![Phoenix Blossoms](./4-Teaching/MUS7746-XR-Performance-Case-Study/PhoeniX-blossoms.jpg)
+![Phoenix development](./4-Teaching/MUS7746-XR-Performance-Case-Study/phoenix-development.jpg)
+![Phoenix Fire](./4-Teaching/MUS7746-XR-Performance-Case-Study/PhoeniX-Fire.png)
+
+[XR Syllabus - More in depth on the Curriculum site above](./4-Teaching/MUS7746-XR-Performance-Case-Study/MUS7746-XR-Performance-Syllabus.pdf)
 
 
 ## Student Samples
