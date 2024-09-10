@@ -1022,8 +1022,26 @@ _General Competencies_
 ![Phoenix Blossoms](./4-Teaching/MUS7746-XR-Performance-Case-Study/PhoeniX-blossoms.jpg)
 ![Phoenix development](./4-Teaching/MUS7746-XR-Performance-Case-Study/phoenix-development.jpg)
 ![Phoenix Fire](./4-Teaching/MUS7746-XR-Performance-Case-Study/PhoeniX-Fire.png)
+![Compression Expansion](./4-Teaching/MUS7746-XR-Performance-Case-Study/CompressionExpansion.jpg)
+
+----
+
+!?[Alice in Wonderland](https://www.youtube.com/watch?v=-FJiUZhIMSg)
+
+!?[Phoenix](https://www.youtube.com/watch?v=1t2Fwtw9ICk)
+
+!?[I See You](https://www.youtube.com/watch?v=GGDNpdovtss)
+
+!?[Dept. of Debris](https://www.youtube.com/watch?v=GGDNpdovtss)
+
+!?[Compression Expansion](https://youtu.be/EMddDhCkIaA)
+
+
+----
 
 [XR Syllabus - More in depth on the Curriculum site above](./4-Teaching/MUS7746-XR-Performance-Case-Study/MUS7746-XR-Performance-Syllabus.pdf)
+
+----
 
 
 ## Student Samples
